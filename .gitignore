@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+dist/
+*.egg-info/
+
+# Logs
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+
+# Output / Data (large)
+bilibili_daily_output/
+bilibili_1363445034_daily/
+moda_series/
+test_daily/
+
+# Embedded repos
+agent-reach/

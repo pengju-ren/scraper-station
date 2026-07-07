@@ -1,0 +1,13 @@
+bilibili:
+  mid: "1363445034"
+  cookie: "163371a8%2C1798775032%2C66e36%2A71CjCKI2voy-wJC3pi0FSLexks4nq0v26lwI9ODZ_sfcx5TWAgj9TUjeR3DlvPoEO2V90SVnlSd2dDMDEzSFM4bXBFR0U2T3dhQkptcWVJdzZtVjR0enFUUWZHNUJKdEZzRHUtV2g1dVF1aUpSRGNfYmNKT1h1NXNwcWNXaWxGTDV2OXNPTUlrZHdnIIEC"
+
+apis:
+  zhipuai_key: "6b61c343f70a4f488e89e6ea47d1a864.6rNGYi9U0w53RDsS"
+  qwen_key: "sk-ws-H.RXXYLLX.LKeh.MEUCIQCKpMLEby4_fnrOGbdsumLRlvVFSuWyYoco75ngWN-GKQIgXWA6hyg0LDOO3iX9xBTjLODFJSTS0bGe7EeSBnWhNyo"
+
+pipeline:
+  limit: 2
+  output_dir: "bilibili_daily_output"
+  download_video: true
+  vision_enabled: true

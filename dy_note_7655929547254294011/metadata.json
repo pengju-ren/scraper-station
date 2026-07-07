@@ -1,0 +1,38 @@
+{
+  "schema": "dy-note-v1",
+  "status": "blocked",
+  "aweme_id": "7655929547254294011",
+  "source_url": "https://www.douyin.com/video/7655929547254294011",
+  "share_url": "https://v.douyin.com/qtUCUGvdQco/",
+  "desc": "我是怎么扭亏之《一站式详解量价关系》第5集，卖点判断。",
+  "hashtags": ["炒股卖点怎么看", "量价关系精讲", "股民交流", "背个竹筐", "理财有风险投资要谨慎"],
+  "transcript_status": "unavailable",
+  "evidence_level": "blocked",
+  "blocked_routes": {
+    "subtitles": {
+      "status": "not_found",
+      "detail": "页面无独立字幕/VTT轨 — 属于画面内嵌文字型视频"
+    },
+    "local_asr": {
+      "status": "unavailable",
+      "detail": "缺少 ffmpeg + whisper/Qwen3-ASR 环境。需运行 scripts/setup_qwen_asr_env.py 安装。"
+    },
+    "douyin_web_ai": {
+      "status": "blocked",
+      "detail": "web-access CDP proxy (localhost:3456) 未运行。需在已登录抖音的 Chrome 启动代理。"
+    },
+    "f2_api": {
+      "status": "blocked",
+      "detail": "F2 库需要抖音 cookie（本地 Chrome/Edge 中未找到 douyin.com cookie）"
+    },
+    "yt_dlp": {
+      "status": "blocked",
+      "detail": "需要 fresh cookie（s_v_web_id）。未登录状态无法通过签名校验。"
+    },
+    "scrapling": {
+      "status": "blocked",
+      "detail": "缺少 curl_cffi 依赖模块"
+    }
+  },
+  "generated_at": "2026-06-30T23:00:00+08:00"
+}
